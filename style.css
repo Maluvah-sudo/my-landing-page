@@ -1,0 +1,146 @@
+body{
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    margin:0;
+    background-color:pink;
+    text-align:center;
+    padding:0;
+
+
+}
+.container{
+          width:80%;
+          margin:auto;
+          text-align:center;
+          padding-top:50px;
+}
+/*features section*/
+.feature{
+        display:flex;
+        gap:40px;/*space between features*/
+        margin-top:40px;/*there will be space betwwen get started and feature*/
+}
+/*button styling*/
+.btn{
+    display:inline-block;/*stays on the same line*/
+    margin-top:15px;
+    padding:10px 20px;
+    background-color:#00ff51;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;/*sharpness of a box*/
+    
+}
+h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+p{
+ color:#555;
+}
+/*hover effect*/
+.btn hover{
+          background-color:#f76e06;
+}
+.feature div{
+            background-color:grey;
+            padding:20px;
+            border-radius:10px;
+            width:120px;
+            text-align:center;
+            color:black;
+            font-size:16px;
+            border-shadow:0 2px 8px;
+            rgba(0,0,0,0.05);
+}
+.feature div:hover{
+           transform:translateY(-8px);/*means move the element upward by 8pixels*/
+/*tranform=change position/shape/size*/           
+           transition:0.3s;
+/*translateY=move on the Y axis(up/down)*/ 
+          box-shadow:0 8px 16px;
+          rgba(0,0,0,0.2);
+}
+.navbar{
+       display:flex;
+       justify-content:space-between;
+       align-items:center;
+       padding:20px;
+       background-color:#fffffff;
+       position:sticky;
+       top:0;
+       box-shadow:0 2px 8px;
+       rgba(0,0,0,0.05);
+}
+.navbar ul{
+          list-style:none;
+          display:flex;
+          gap:20px;
+          padding:0;
+          margin:0;
+}
+.navbar a{
+         text-decoration:none;
+         color:green;
+}
+.navbar a:hover{
+              color:blueviolet;
+}
+@media(max-width:768px){
+    .feature{
+        flex-direction:column;
+        align-items:center;
+        gap:40px;
+    }
+}
+.navbar ul{
+         flex-direction:column;
+         gap:10px;
+         margin-top:10px;
+}
+.feature i{
+          font-size:20px;
+          margin-bottom:10px;
+}
+.contact{
+        text-align:center;
+        padding:60px 20px;
+}
+.contact form{
+             display:flex;
+             flex-direction:column;
+             gap:15px;
+             max-width:400px;
+             margin:0 auto;
+             padding:20px;
+             box-shadow:0 5px 15px;
+             border-radius:5px;
+}
+.contact input,
+.contact textarea{
+                 padding:12px;
+                 border: 1px solid#ccc;
+                 border-radius:5px;
+                 font-size:15px;;
+}
+.contact button{
+               background-color:grey;
+               color:black;
+               border-radius:5px;
+}
+.container input:focus,
+.container textarea:focus{
+                         outline:none;
+                         border-color:#007BFF;
+}
+.footer{
+       font-size:20px;
+       font-family:Georgia, 'Times New Roman', Times, serif;
+       margin-top:50px;
+       text-align:right;
+       color:black;      
+}
+.footer p{
+        font-size:20px;
+        opacity:0.8;
+}
+}
